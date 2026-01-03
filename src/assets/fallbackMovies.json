@@ -1,0 +1,218 @@
+[
+  {
+    "id": 19995,
+    "title": "Avatar",
+    "overview": "Paraplegic Marine Jake Sully infiltrates the Na'vi on Pandora but falls in love with their world and fights to protect it.",
+    "poster_path": "/jRXYjXNq0Cs2TcJjLkki24MLp7u.jpg",
+    "backdrop_path": "/lmZFxXgJE3vgrciwuDib0N8CfQo.jpg",
+    "vote_average": 7.6,
+    "release_date": "2009-12-10",
+    "runtime": 162,
+    "genres": [
+      {"id": 28, "name": "Action"},
+      {"id": 12, "name": "Adventure"},
+      {"id": 878, "name": "Science Fiction"}
+    ],
+    "cast": [
+      {"id": 65731, "name": "Sam Worthington", "character": "Jake Sully", "profile_path": "/9jM0FIVsx8G7XGvL1MS5d29MdrS.jpg"},
+      {"id": 8691, "name": "Zoe Saldana", "character": "Neytiri", "profile_path": "/hsmz9sFPTZJgOD7m4G1OrVnVHVV.jpg"},
+      {"id": 8693, "name": "Sigourney Weaver", "character": "Grace Augustine", "profile_path": "/8xmj1qgWg1IQjJfBVldcZYm0VQk.jpg"},
+      {"id": 32747, "name": "Stephen Lang", "character": "Miles Quaritch", "profile_path": "/vKKxYzXsvthM5bX0u38h1d3x1Ce.jpg"},
+      {"id": 10207, "name": "Michelle Rodriguez", "character": "Trudy Chacón", "profile_path": "/hwM2Xa3aCThJIDuCHvK2NE2jcUh.jpg"},
+      {"id": 1259, "name": "Giovanni Ribisi", "character": "Parker Selfridge", "profile_path": "/4vo6GZpWw7gzrcTxJAsGB20tnXL.jpg"}
+    ],
+    "videos": [
+      {"key": "5PSNL1qE6VY", "name": "Official Trailer"}
+    ],
+    "isOffline": true
+  },
+  {
+    "id": 76600,
+    "title": "Avatar: The Way of Water",
+    "overview": "Jake Sully and Neytiri build a family but must flee to the ocean clans when the RDA returns to Pandora.",
+    "poster_path": "/94xxm5701CzODiI1RTuU2F6Poe.jpg",
+    "backdrop_path": "/s16H6tpK2utvwDtzZ8Qy4qm5Emw.jpg",
+    "vote_average": 7.6,
+    "release_date": "2022-12-14",
+    "runtime": 192,
+    "genres": [
+      {"id": 12, "name": "Adventure"},
+      {"id": 878, "name": "Science Fiction"},
+      {"id": 14, "name": "Fantasy"}
+    ],
+    "cast": [
+      {"id": 65731, "name": "Sam Worthington", "character": "Jake Sully", "profile_path": "/9jM0FIVsx8G7XGvL1MS5d29MdrS.jpg"},
+      {"id": 8691, "name": "Zoe Saldana", "character": "Neytiri", "profile_path": "/hsmz9sFPTZJgOD7m4G1OrVnVHVV.jpg"},
+      {"id": 66072, "name": "Sigourney Weaver", "character": "Kiri", "profile_path": "/8xmj1qgWg1IQjJfBVldcZYm0VQk.jpg"},
+      {"id": 1315339, "name": "Britain Dalton", "character": "Lo'ak", "profile_path": null},
+      {"id": 1320558, "name": "Jamie Flatters", "character": "Neteyam", "profile_path": null},
+      {"id": 1320562, "name": "Trinity Jo-Li Bliss", "character": "Tuktirey", "profile_path": null}
+    ],
+    "videos": [
+      {"key": "d9MyW72ELq0", "name": "Official Trailer"}
+    ],
+    "isOffline": true
+  },
+  {
+    "id": 934433,
+    "title": "Sonic the Hedgehog 2",
+    "overview": "Sonic teams up with Tails to stop Dr. Robotnik and Knuckles from wielding an emerald with reality-bending power.",
+    "poster_path": "/6DrHO1jr3qVrViUO6s6kFiAGM7.jpg",
+    "backdrop_path": "/egoyMDLqCxzjnSrWOz50uLlJWmD.jpg",
+    "vote_average": 7.5,
+    "release_date": "2022-04-08",
+    "runtime": 122,
+    "genres": [
+      {"id": 28, "name": "Action"},
+      {"id": 35, "name": "Comedy"},
+      {"id": 10751, "name": "Family"}
+    ],
+    "cast": [
+      {"id": 15440, "name": "Ben Schwartz", "character": "Sonic (voice)", "profile_path": "/wecOVesgOpZRLr0S3ebw3tI63wM.jpg"},
+      {"id": 58375, "name": "James Marsden", "character": "Tom Wachowski", "profile_path": "/4X3phdigxLXAVN0EXCQ9m7qCtcC.jpg"},
+      {"id": 1892, "name": "Jim Carrey", "character": "Dr. Robotnik", "profile_path": "/4q1xCn7nVZ5Or0FR3kwYctzIqAs.jpg"},
+      {"id": 35510, "name": "Tika Sumpter", "character": "Maddie Wachowski", "profile_path": "/jrRVTJQH2dxzWEUOJrar7A3tdgl.jpg"},
+      {"id": 18707, "name": "Colleen O'Shaughnessey", "character": "Tails (voice)", "profile_path": null},
+      {"id": 1250422, "name": "Idris Elba", "character": "Knuckles (voice)", "profile_path": "/kAREITG1SY3oCp0gxSq3H8O77Vr.jpg"}
+    ],
+    "videos": [
+      {"key": "47r8FXYZWNU", "name": "Final Trailer"}
+    ],
+    "isOffline": true
+  },
+  {
+    "id": 675353,
+    "title": "Sonic the Hedgehog",
+    "overview": "After causing a power outage, Sonic hides in Green Hills and teams up with a small-town sheriff to evade Dr. Robotnik.",
+    "poster_path": "/aQvJ5WPzZgYVDrxLX4R6cLJCEaQ.jpg",
+    "backdrop_path": "/aC9Oa8W7c2N0g7RfaOa4n5YdGkP.jpg",
+    "vote_average": 7.3,
+    "release_date": "2020-02-12",
+    "runtime": 99,
+    "genres": [
+      {"id": 28, "name": "Action"},
+      {"id": 35, "name": "Comedy"},
+      {"id": 10751, "name": "Family"}
+    ],
+    "cast": [
+      {"id": 15440, "name": "Ben Schwartz", "character": "Sonic (voice)", "profile_path": "/wecOVesgOpZRLr0S3ebw3tI63wM.jpg"},
+      {"id": 58375, "name": "James Marsden", "character": "Tom Wachowski", "profile_path": "/4X3phdigxLXAVN0EXCQ9m7qCtcC.jpg"},
+      {"id": 1892, "name": "Jim Carrey", "character": "Dr. Robotnik", "profile_path": "/4q1xCn7nVZ5Or0FR3kwYctzIqAs.jpg"},
+      {"id": 1200065, "name": "Tika Sumpter", "character": "Maddie Wachowski", "profile_path": "/jrRVTJQH2dxzWEUOJrar7A3tdgl.jpg"},
+      {"id": 2343665, "name": "Natasha Rothwell", "character": "Rachel", "profile_path": null},
+      {"id": 12891, "name": "Neal McDonough", "character": "Major Bennington", "profile_path": "/2kCbmHChPznkzIINFob4ApJVv7h.jpg"}
+    ],
+    "videos": [
+      {"key": "szby7ZHLnkA", "name": "Official Trailer"}
+    ],
+    "isOffline": true
+  },
+  {
+    "id": 298618,
+    "title": "The Flash",
+    "overview": "Barry Allen races back in time to save his mother, fracturing the timeline and unleashing a multiverse crisis.",
+    "poster_path": "/rktDFPbfHfUbArZ6OOOKsXcv0Bm.jpg",
+    "backdrop_path": "/9hhEtvIbD5Y4yRdkCa3n6n2bwFb.jpg",
+    "vote_average": 6.8,
+    "release_date": "2023-06-13",
+    "runtime": 144,
+    "genres": [
+      {"id": 28, "name": "Action"},
+      {"id": 878, "name": "Science Fiction"},
+      {"id": 12, "name": "Adventure"}
+    ],
+    "cast": [
+      {"id": 3131, "name": "Ezra Miller", "character": "Barry Allen / The Flash", "profile_path": "/dRk84E1DCFiqPdd87b6d7upn0Kp.jpg"},
+      {"id": 16266, "name": "Michael Keaton", "character": "Bruce Wayne / Batman", "profile_path": "/jHdpCq9OfZrWQnJ8mLB8U7nP5lR.jpg"},
+      {"id": 1245, "name": "Ben Affleck", "character": "Bruce Wayne / Batman", "profile_path": "/vD2Rhf6GywS8tJHKkTz1nWSjlEl.jpg"},
+      {"id": 17630, "name": "Sasha Calle", "character": "Kara Zor-El / Supergirl", "profile_path": null},
+      {"id": 1283, "name": "Michael Shannon", "character": "General Zod", "profile_path": "/bnNW2RD0gAtXbIRs6q3ZdMMd0wT.jpg"},
+      {"id": 5741, "name": "Kiersey Clemons", "character": "Iris West", "profile_path": "/2iAZju2CevulaHYodEcRWWEDuRJ.jpg"}
+    ],
+    "videos": [
+      {"key": "hebWYacbdvc", "name": "Final Trailer"}
+    ],
+    "isOffline": true
+  },
+  {
+    "id": 507089,
+    "title": "Five Nights at Freddy's",
+    "overview": "A troubled security guard discovers that the animatronics at Freddy Fazbear's Pizza are far more sinister than they appear.",
+    "poster_path": "/7BpNtNfxuocYEVREzVMO75hso1l.jpg",
+    "backdrop_path": "/zbyKX3GLxvMEwttNtWwJTnHBGFw.jpg",
+    "vote_average": 7.7,
+    "release_date": "2023-10-25",
+    "runtime": 110,
+    "genres": [
+      {"id": 27, "name": "Horror"},
+      {"id": 9648, "name": "Mystery"},
+      {"id": 53, "name": "Thriller"}
+    ],
+    "cast": [
+      {"id": 20317, "name": "Josh Hutcherson", "character": "Mike Schmidt", "profile_path": "/x3P5XV41p00gPog8wWsz5ytB1un.jpg"},
+      {"id": 1229014, "name": "Piper Rubio", "character": "Abby", "profile_path": null},
+      {"id": 62064, "name": "Elizabeth Lail", "character": "Vanessa", "profile_path": "/pkpoYlKwEa83cebWPdGZ273uroh.jpg"},
+      {"id": 11108, "name": "Matthew Lillard", "character": "Steve Raglan", "profile_path": "/u10QTGmRr85Jg40xqos0kn0O5Hy.jpg"},
+      {"id": 1385797, "name": "Kat Conner Sterling", "character": "Max", "profile_path": null},
+      {"id": 1154401, "name": "Mary Stuart Masterson", "character": "Aunt Jane", "profile_path": "/6nTWpY9HGisest9frN7kYMva9nG.jpg"}
+    ],
+    "videos": [
+      {"key": "0VH9WCFV6XQ", "name": "Official Trailer"}
+    ],
+    "isOffline": true
+  },
+  {
+    "id": 447365,
+    "title": "Guardians of the Galaxy Vol. 3",
+    "overview": "The Guardians rally to defend Rocket's life, confronting the High Evolutionary and their unresolved pasts.",
+    "poster_path": "/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+    "backdrop_path": "/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
+    "vote_average": 7.9,
+    "release_date": "2023-05-03",
+    "runtime": 150,
+    "genres": [
+      {"id": 878, "name": "Science Fiction"},
+      {"id": 12, "name": "Adventure"},
+      {"id": 28, "name": "Action"}
+    ],
+    "cast": [
+      {"id": 73457, "name": "Chris Pratt", "character": "Peter Quill / Star-Lord", "profile_path": "/83o3koL82jt30EJ0rz4Bnzrt2dd.jpg"},
+      {"id": 1254, "name": "Zoe Saldana", "character": "Gamora", "profile_path": "/hsmz9sFPTZJgOD7m4G1OrVnVHVV.jpg"},
+      {"id": 163121, "name": "Dave Bautista", "character": "Drax", "profile_path": "/lLfHq2BZT0ZDkJXovF0QMgLw4zj.jpg"},
+      {"id": 1953, "name": "Bradley Cooper", "character": "Rocket (voice)", "profile_path": "/mw8JxVn7gL9bBMTt9u0l1WB7q3E.jpg"},
+      {"id": 543530, "name": "Pom Klementieff", "character": "Mantis", "profile_path": "/gExc0pj7Tn6VP7NU8s2GkmRGMSR.jpg"},
+      {"id": 527091, "name": "Karen Gillan", "character": "Nebula", "profile_path": "/tKnbRlJ9vpllNl5Bgt1Ic8jYXHE.jpg"}
+    ],
+    "videos": [
+      {"key": "u3V5KDHRQvk", "name": "Official Trailer"}
+    ],
+    "isOffline": true
+  },
+  {
+    "id": 667538,
+    "title": "Transformers: Rise of the Beasts",
+    "overview": "Noah Diaz teams with the Autobots and Maximals to stop Unicron's heralds from using a key that could consume the planet.",
+    "poster_path": "/gPbM0MK8CP8A174rmUwGsADNYKD.jpg",
+    "backdrop_path": "/6YXzHiK9kIeHMNMm2tp0nUsS2EF.jpg",
+    "vote_average": 7.2,
+    "release_date": "2023-06-06",
+    "runtime": 127,
+    "genres": [
+      {"id": 28, "name": "Action"},
+      {"id": 12, "name": "Adventure"},
+      {"id": 878, "name": "Science Fiction"}
+    ],
+    "cast": [
+      {"id": 169337, "name": "Anthony Ramos", "character": "Noah Diaz", "profile_path": "/kqjKse3wZsKU8l0zkBa3zii6aVJ.jpg"},
+      {"id": 1250422, "name": "Dominique Fishback", "character": "Elena Wallace", "profile_path": "/A4URTzszbmPeuSdIsiQEUy12S9O.jpg"},
+      {"id": 2988, "name": "Ron Perlman", "character": "Optimus Primal (voice)", "profile_path": "/qWivkBruDjA1v3Ju2rKHFopGWoa.jpg"},
+      {"id": 2963, "name": "Peter Cullen", "character": "Optimus Prime (voice)", "profile_path": "/2ex2beZ4ssMeOduLD0ILzXKyv1C.jpg"},
+      {"id": 57918, "name": "Michelle Yeoh", "character": "Airazor (voice)", "profile_path": "/ynAC6jAaGgBtGMIyEB5YViyyh9m.jpg"},
+      {"id": 40996, "name": "Pete Davidson", "character": "Mirage (voice)", "profile_path": "/hgg1a53G6ncQfectSM6VjGJ0uYx.jpg"}
+    ],
+    "videos": [
+      {"key": "IPF6SBK7yoY", "name": "Final Trailer"}
+    ],
+    "isOffline": true
+  }
+]
